@@ -1,0 +1,130 @@
+
+/* ==================================================
+   AstroGraphia Design System
+   Theme: Celestial Dawn
+   Art Direction: Celestial Archive
+   Version: 1.0
+   ================================================== */
+
+[data-theme="celestial-dawn"] {
+    color-scheme: light;
+
+    /* ================================================
+       1. Primitive Colors
+       ================================================ */
+
+    /* Daylight */
+    --daylight-50: #FFFFFF;
+    --daylight-100: #FCFBF8;
+    --daylight-200: #F5F3EE;
+    --daylight-300: #EDF1F5;
+    --daylight-400: #E4EAF1;
+    --daylight-500: #D1D9E2;
+
+    /* Celestial Ink */
+    --blue-950: #192C43;
+    --blue-800: #294766;
+    --blue-700: #355D87;
+    --blue-400: #7293B5;
+    --blue-100: #DCE7F3;
+
+    /* Archive Gold */
+    --gold-900: #6F5024;
+    --gold-700: #89652F;
+    --gold-500: #B89960;
+    --gold-200: #E4D2AC;
+    --gold-100: #F2E9D8;
+
+    /* Graphite */
+    --neutral-900: #202C3B;
+    --neutral-700: #405166;
+    --neutral-600: #53657A;
+    --neutral-400: #8290A0;
+    --neutral-300: #AAB5C2;
+
+    /* Functional Colors */
+    --green-700: #356B53;
+    --green-100: #E5F0E9;
+
+    --amber-700: #875B19;
+    --amber-100: #F7EDD8;
+
+    --red-700: #A33F48;
+    --red-100: #F7E5E7;
+
+    --info-100: #E7EFF8;
+
+
+    /* ================================================
+       2. Semantic Colors
+       ================================================ */
+
+    /* Background & Surface */
+    --bg-app: var(--daylight-200);
+    --bg-sidebar: var(--daylight-300);
+    --bg-surface: var(--daylight-100);
+    --bg-elevated: var(--daylight-50);
+    --bg-hover: var(--daylight-400);
+    --bg-selected: var(--blue-100);
+    --bg-input: var(--daylight-50);
+    --bg-overlay: rgba(25, 44, 67, 0.35);
+
+    /* Borders */
+    --border-subtle: var(--daylight-400);
+    --border-default: var(--daylight-500);
+    --border-strong: var(--blue-400);
+    --border-focus: var(--blue-700);
+
+    /* Text */
+    --text-primary: var(--neutral-900);
+    --text-secondary: var(--neutral-700);
+    --text-muted: var(--neutral-600);
+    --text-disabled: var(--neutral-400);
+    --text-editorial: var(--blue-950);
+    --text-on-accent: var(--daylight-50);
+    --text-link: var(--blue-700);
+    --text-link-hover: var(--blue-800);
+
+    /* Primary Accent: Science & Interaction */
+    --accent-primary: var(--blue-700);
+    --accent-primary-hover: var(--blue-800);
+    --accent-primary-active: var(--blue-950);
+    --accent-primary-subtle: var(--blue-100);
+
+    /* Creative Accent: Humanities & Creation */
+    --accent-creative: var(--gold-700);
+    --accent-creative-hover: var(--gold-900);
+    --accent-creative-active: #583E1B;
+    --accent-creative-muted: var(--gold-500);
+
+    /* Status: Success */
+    --status-success: var(--green-700);
+    --status-success-bg: var(--green-100);
+
+    /* Status: Warning */
+    --status-warning: var(--amber-700);
+    --status-warning-bg: var(--amber-100);
+
+    /* Status: Error */
+    --status-error: var(--red-700);
+    --status-error-bg: var(--red-100);
+
+    /* Status: Information */
+    --status-info: var(--blue-700);
+    --status-info-bg: var(--info-100);
+
+    /* Focus & Selection */
+    --focus-ring: var(--blue-700);
+    --selection-bg: var(--blue-100);
+    --selection-text: var(--blue-950);
+
+    /* Scrollbar */
+    --scrollbar-track: var(--daylight-300);
+    --scrollbar-thumb: var(--daylight-500);
+    --scrollbar-thumb-hover: var(--blue-400);
+
+    /* Shadows */
+    --shadow-sm: 0 2px 6px rgba(25, 44, 67, 0.05);
+    --shadow-md: 0 4px 16px rgba(25, 44, 67, 0.08);
+    --shadow-lg: 0 8px 32px rgba(25, 44, 67, 0.12);
+}

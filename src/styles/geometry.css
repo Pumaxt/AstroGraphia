@@ -1,0 +1,24 @@
+/* ==================================================
+   AstroGraphia Design System
+   Shape Language: Restrained Geometry
+   ================================================== */
+
+:root {
+    /* Border Radius */
+    --radius-none: 0px;
+    --radius-xs: 2px;
+    --radius-sm: 4px;
+    --radius-md: 6px;
+    --radius-lg: 8px;
+    --radius-full: 9999px;
+
+    /* Border Width */
+    --border-width-none: 0px;
+    --border-width-default: 1px;
+    --border-width-strong: 2px;
+
+    /* Default Geometry */
+    --radius-control: var(--radius-sm);
+    --radius-panel: var(--radius-sm);
+    --radius-overlay: var(--radius-md);
+}

@@ -1,0 +1,128 @@
+
+/* ==================================================
+   AstroGraphia Design System
+   Theme: Deep Space
+   Art Direction: Celestial Archive
+   Version: 1.0
+   ================================================== */
+
+:root,
+[data-theme="deep-space"] {
+    color-scheme: dark;
+
+    /* ================================================
+       1. Primitive Colors
+       ================================================ */
+
+    /* Deep Space */
+    --space-950: #0B1018;
+    --space-900: #121A26;
+    --space-800: #1B2636;
+    --space-700: #253347;
+    --space-600: #303E50;
+
+    /* Celestial Blue */
+    --blue-700: #344F70;
+    --blue-500: #577DA5;
+    --blue-300: #8BAFD4;
+    --blue-100: #B5CDE5;
+
+    /* Archive Gold */
+    --gold-700: #806744;
+    --gold-500: #A88B60;
+    --gold-300: #C5A675;
+    --gold-100: #E2C99B;
+
+    /* Starlight */
+    --neutral-500: #64748B;
+    --neutral-400: #8B9BAF;
+    --neutral-300: #B6C2D0;
+    --neutral-100: #E3E9F2;
+    --ivory: #F3EFE6;
+
+    /* Functional Colors */
+    --green-300: #83B5A0;
+    --green-900: #1B302C;
+
+    --amber-300: #E0B36A;
+    --amber-900: #382D1F;
+
+    --red-300: #D98B8B;
+    --red-900: #38242B;
+
+    --info-900: #1E3045;
+
+
+    /* ================================================
+       2. Semantic Colors
+       ================================================ */
+
+    /* Background & Surface */
+    --bg-app: var(--space-950);
+    --bg-sidebar: var(--space-900);
+    --bg-surface: var(--space-900);
+    --bg-elevated: var(--space-800);
+    --bg-hover: var(--space-700);
+    --bg-selected: var(--blue-700);
+    --bg-input: var(--space-950);
+    --bg-overlay: rgba(0, 0, 0, 0.55);
+
+    /* Borders */
+    --border-subtle: var(--space-700);
+    --border-default: var(--space-600);
+    --border-strong: var(--blue-500);
+    --border-focus: var(--blue-300);
+
+    /* Text */
+    --text-primary: var(--neutral-100);
+    --text-secondary: var(--neutral-300);
+    --text-muted: var(--neutral-400);
+    --text-disabled: var(--neutral-500);
+    --text-editorial: var(--ivory);
+    --text-on-accent: var(--space-950);
+    --text-link: var(--blue-300);
+    --text-link-hover: var(--blue-100);
+
+    /* Primary Accent: Science & Interaction */
+    --accent-primary: var(--blue-300);
+    --accent-primary-hover: var(--blue-100);
+    --accent-primary-active: var(--blue-500);
+    --accent-primary-subtle: var(--blue-700);
+
+    /* Creative Accent: Humanities & Creation */
+    --accent-creative: var(--gold-300);
+    --accent-creative-hover: var(--gold-100);
+    --accent-creative-active: var(--gold-500);
+    --accent-creative-muted: var(--gold-700);
+
+    /* Status: Success */
+    --status-success: var(--green-300);
+    --status-success-bg: var(--green-900);
+
+    /* Status: Warning */
+    --status-warning: var(--amber-300);
+    --status-warning-bg: var(--amber-900);
+
+    /* Status: Error */
+    --status-error: var(--red-300);
+    --status-error-bg: var(--red-900);
+
+    /* Status: Information */
+    --status-info: var(--blue-300);
+    --status-info-bg: var(--info-900);
+
+    /* Focus & Selection */
+    --focus-ring: var(--blue-300);
+    --selection-bg: var(--blue-700);
+    --selection-text: var(--neutral-100);
+
+    /* Scrollbar */
+    --scrollbar-track: var(--space-900);
+    --scrollbar-thumb: var(--space-600);
+    --scrollbar-thumb-hover: var(--blue-500);
+
+    /* Shadows */
+    --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.15);
+    --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.25);
+    --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.35);
+}

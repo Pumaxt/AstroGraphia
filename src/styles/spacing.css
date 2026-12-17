@@ -1,0 +1,27 @@
+/* ==================================================
+   AstroGraphia Design System
+   Spacing: 4px Grid
+   Density: Compact but Breathable
+   ================================================== */
+
+:root {
+    /* Primitive Spacing */
+    --space-0: 0px;
+    --space-0-5: 2px;
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-5: 20px;
+    --space-6: 24px;
+    --space-8: 32px;
+    --space-10: 40px;
+    --space-12: 48px;
+
+    /* Semantic Spacing */
+    --spacing-inline: var(--space-2);
+    --spacing-control: var(--space-3);
+    --spacing-panel: var(--space-4);
+    --spacing-group: var(--space-6);
+    --spacing-page: var(--space-6);
+}
