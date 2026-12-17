@@ -1,0 +1,27 @@
+# Dependencies and build outputs
+node_modules/
+dist/
+dist-ssr/
+/src-tauri/target/
+/src-tauri/gen/
+*.tsbuildinfo
+
+# Local configuration and logs
+.env
+.env.*
+!.env.example
+*.local
+*.log
+
+# Editors and operating systems
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+/docs/UI设计.md
