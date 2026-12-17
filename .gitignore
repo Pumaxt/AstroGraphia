@@ -25,3 +25,5 @@ Thumbs.db
 *.sln
 *.sw?
 /docs/UI设计.md
+
+/AGENTS.md
